@@ -15,8 +15,6 @@ Rede neural de valor (`768 -> 64 -> 32 -> 1`) em Python puro com entrada esparsa
 ## Comandos
 
 ```bash
-cd /home/yago/testes/Xadrezamento
-
 # Treinar usando ~50% da CPU (6 workers no 5500X3D)
 python3 train.py --episodes 120 --workers 6
 
